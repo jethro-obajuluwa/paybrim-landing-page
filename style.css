@@ -1,4 +1,27 @@
-/* The bordered box around the whole strip */
+:root {
+  /* Colors */
+  --dark: #082f38;
+  --primary: #0b6e75;
+  --accent: #ff6b4a;
+  --accent-text: #d9442a;
+  --tint: #ddf1f1;
+  --bg: #f4f8f8;
+  --text: #1c2b33;
+  --text-soft: #33474f;
+  --text-muted: #4a5f68;
+  --border: #d3e3e4;
+  --white: #ffffff;
+
+  /* Badges */
+  --paid-bg: #ddf1f1;
+  --paid-text: #08535a;
+  --pending-bg: #ffe3da;
+  --pending-text: #9a3412;
+
+  /* Fonts */
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+} /* The bordered box around the whole strip */
 .strip {
   max-width: 1136px;
   margin: 32px auto 0;
