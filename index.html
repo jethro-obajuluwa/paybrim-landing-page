@@ -14,27 +14,61 @@
   </head>
 
   <body>
-    <!-- HEADER -->
+    <!-- ================= HEADER ================= -->
     <header class="topbar">
       <a href="#home" class="brand">
         <img src="images/logo.svg" alt="" class="brand-logo" />
         <span class="brand-name">Paybrim</span>
       </a>
 
-      <nav class="topnav">
+      <!-- desktop links -->
+      <nav class="topnav" aria-label="Main">
         <a href="#features" class="nav-link">Features</a>
         <a href="#solutions" class="nav-link">Solutions</a>
         <a href="#resources" class="nav-link">Resources</a>
       </nav>
 
-      <a href="#" class="btn btn-primary">Get Started</a>
+      <!-- mobile menu (no JavaScript needed) -->
+      <details class="menu">
+        <summary>
+          <span class="sr-only">Menu</span>
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </summary>
+        <nav class="menu-panel" aria-label="Mobile">
+          <a href="#features" class="menu-link">Features</a>
+          <a href="#solutions" class="menu-link">Solutions</a>
+          <a href="#resources" class="menu-link">Resources</a>
+        </nav>
+      </details>
+
+      <a href="#" class="btn btn-primary btn-arrow">Get Started</a>
     </header>
 
     <main>
-      <!-- HERO -->
+      <!-- ================= HERO ================= -->
       <section class="hero" id="home">
         <div class="hero-text">
-          <p class="eyebrow">All-in-One Digital Finance</p>
+          <p class="eyebrow">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true">
+              <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+            </svg>
+            All-in-One Digital Finance
+          </p>
           <h1>
             Manage payments, transfer funds, and track invoices
             <span class="highlight">in one place.</span>
@@ -45,7 +79,7 @@
             every invoice across any device.
           </p>
           <div class="buttons">
-            <a href="#" class="btn btn-primary">Get Started Free</a>
+            <a href="#" class="btn btn-primary btn-arrow">Get Started Free</a>
             <a href="#features" class="btn btn-secondary">Explore Features</a>
           </div>
         </div>
@@ -76,21 +110,63 @@
 
             <div class="invoices-header">
               <h2 class="invoices-title">Recent Invoices</h2>
-              <a href="#" class="link-text">View all</a>
+              <a href="#" class="link-text link-arrow">View all</a>
             </div>
 
             <ul class="invoice-list">
               <li class="invoice">
+                <span class="invoice-icon">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M6 3h9l4 4v14H6zM9 13h7M9 17h5" />
+                  </svg>
+                </span>
                 <span class="invoice-name">INV-104 • Studio Design</span>
                 <span class="invoice-amount">$1,200.00</span>
                 <span class="badge badge-paid">Paid</span>
               </li>
               <li class="invoice">
+                <span class="invoice-icon">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M6 3h9l4 4v14H6zM9 13h7M9 17h5" />
+                  </svg>
+                </span>
                 <span class="invoice-name">INV-105 • Web Consulting</span>
                 <span class="invoice-amount">$850.00</span>
                 <span class="badge badge-pending">Pending</span>
               </li>
               <li class="invoice">
+                <span class="invoice-icon">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M6 3h9l4 4v14H6zM9 13h7M9 17h5" />
+                  </svg>
+                </span>
                 <span class="invoice-name">INV-106 • Monthly Retainer</span>
                 <span class="invoice-amount">$2,400.00</span>
                 <span class="badge badge-paid">Paid</span>
@@ -100,7 +176,7 @@
         </div>
       </section>
 
-      <!-- PARTNER STRIP -->
+      <!-- ================= PARTNER STRIP ================= -->
       <section class="strip">
         <p class="strip-label">
           Trusted by modern teams and growing businesses
@@ -114,7 +190,7 @@
         </ul>
       </section>
 
-      <!-- FEATURES -->
+      <!-- ================= FEATURES ================= -->
       <section id="features" class="section">
         <div class="section-heading">
           <h2>Everything you need to move and manage money</h2>
@@ -194,62 +270,115 @@
         </div>
       </section>
 
-      <!-- SOLUTIONS -->
-      <section id="solutions" class="section">
-        <div class="section-heading">
-          <h2>Built for the way you work</h2>
-          <p>
-            Flexible digital financial tools designed to adapt to individuals,
-            independent professionals, and growing teams.
-          </p>
-        </div>
-
-        <div class="solution-cards">
-          <article class="solution-card">
-            <img
-              src="images/freelancer-laptop.jpg"
-              alt="A young man working on his laptop"
-              width="1200"
-              height="675"
-              loading="lazy" />
-            <h3>For Freelancers &amp; Creators</h3>
+      <!-- ================= SOLUTIONS ================= -->
+      <section id="solutions" class="section section-tint">
+        <div class="solutions-layout">
+          <!-- left column -->
+          <div class="solutions-intro">
+            <h2>Built for the way you work</h2>
             <p>
-              Send branded invoices in seconds, track client payments, and keep
-              project income organized without spreadsheets.
+              Flexible digital financial tools designed to adapt to individuals,
+              independent professionals, and growing teams.
             </p>
-          </article>
+            <a href="#" class="btn btn-primary btn-arrow">Explore Solutions</a>
+          </div>
 
-          <article class="solution-card">
-            <img
-              src="images/small-business.jpg"
-              alt="A shop owner checking a tablet"
-              width="1200"
-              height="675"
-              loading="lazy" />
-            <h3>For Small Businesses</h3>
-            <p>
-              Pay suppliers on time, manage recurring bills, and monitor daily
-              cash flow from any desktop or mobile browser.
-            </p>
-          </article>
+          <!-- right column: three cards in one row -->
+          <div class="solution-cards">
+            <article class="solution-card">
+              <div class="solution-media">
+                <img
+                  src="images/freelancer-laptop.jpg"
+                  alt="A freelancer wearing headphones working on a laptop"
+                  width="1200"
+                  height="675"
+                  loading="lazy" />
+                <span class="card-badge">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                    aria-hidden="true">
+                    <rect x="3" y="7" width="18" height="13" rx="2" />
+                    <path d="M9 7V4h6v3M3 13h18" />
+                  </svg>
+                </span>
+              </div>
+              <h3>For Freelancers &amp; Creators</h3>
+              <p>
+                Send branded invoices in seconds, track client payments, and
+                keep project income organized without spreadsheets.
+              </p>
+            </article>
 
-          <article class="solution-card">
-            <img
-              src="images/man-using-phone-smiling.jpg"
-              alt="A man smiling at his phone"
-              width="1200"
-              height="675"
-              loading="lazy" />
-            <h3>For Everyday Personal Finance</h3>
-            <p>
-              Transfer funds to friends or family, split expenses, and keep a
-              clear record of all your digital transactions.
-            </p>
-          </article>
+            <article class="solution-card">
+              <div class="solution-media">
+                <img
+                  src="images/small-business.jpg"
+                  alt="A shop owner checking a tablet beside a clothing rack"
+                  width="1200"
+                  height="675"
+                  loading="lazy" />
+                <span class="card-badge">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M4 9l2-5h12l2 5M4 9v11h16V9M4 9h16M10 20v-6h4v6" />
+                  </svg>
+                </span>
+              </div>
+              <h3>For Small Businesses</h3>
+              <p>
+                Pay suppliers on time, manage recurring bills, and monitor daily
+                cash flow from any desktop or mobile browser.
+              </p>
+            </article>
+
+            <article class="solution-card">
+              <div class="solution-media">
+                <img
+                  src="images/man-using-phone-smiling.jpg"
+                  alt="A man smiling at his phone while holding a mug"
+                  width="1200"
+                  height="675"
+                  loading="lazy" />
+                <span class="card-badge">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    aria-hidden="true">
+                    <circle cx="9" cy="8" r="3.5" />
+                    <path
+                      d="M2.5 20c0-3.6 3-6 6.5-6s6.5 2.4 6.5 6M17 5a3.5 3.5 0 010 6M18 14c2.3.6 3.5 2.4 3.5 6" />
+                  </svg>
+                </span>
+              </div>
+              <h3>For Everyday Personal Finance</h3>
+              <p>
+                Transfer funds to friends or family, split expenses, and keep a
+                clear record of all your digital transactions.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
 
-      <!-- HOW IT WORKS -->
+      <!-- ================= HOW IT WORKS ================= -->
       <section id="how-it-works" class="section">
         <div class="section-heading">
           <h2>Up and running in three simple steps</h2>
@@ -257,20 +386,70 @@
 
         <ol class="steps">
           <li class="step">
+            <div class="step-top">
+              <span class="step-num" aria-hidden="true">1</span>
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                aria-hidden="true">
+                <circle cx="10" cy="8" r="4" />
+                <path d="M3 21c0-4 3.2-6 7-6M18 15v6M15 18h6" />
+              </svg>
+              <span class="step-line" aria-hidden="true"></span>
+            </div>
             <h3>Create Your Account</h3>
             <p>
               Set up your Paybrim workspace in minutes with a streamlined
               onboarding flow.
             </p>
           </li>
+
           <li class="step">
+            <div class="step-top">
+              <span class="step-num" aria-hidden="true">2</span>
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                aria-hidden="true">
+                <rect x="3" y="6" width="18" height="13" rx="2" />
+                <path d="M3 10h18M7 15h4" />
+              </svg>
+              <span class="step-line" aria-hidden="true"></span>
+            </div>
             <h3>Connect Your Payment Details</h3>
             <p>
               Link your preferred payout account and customize your invoice
               preferences.
             </p>
           </li>
+
           <li class="step">
+            <div class="step-top">
+              <span class="step-num" aria-hidden="true">3</span>
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M8 12.5l3 3 5-6" />
+              </svg>
+            </div>
             <h3>Send, Track, and Get Paid</h3>
             <p>
               Transfer funds, issue invoices, and monitor every transaction in
@@ -280,8 +459,8 @@
         </ol>
       </section>
 
-      <!-- RESOURCES & FAQ -->
-      <section id="resources" class="section">
+      <!-- ================= RESOURCES & FAQ ================= -->
+      <section id="resources" class="section section-tint">
         <div class="section-heading">
           <h2>Resources &amp; frequently asked questions</h2>
           <p>
@@ -297,7 +476,7 @@
               Learn how to set up your profile, send your first transfer, and
               customize invoice templates.
             </p>
-            <a href="#" class="link-text">Read Guide</a>
+            <a href="#" class="link-text link-arrow">Read Guide</a>
           </article>
 
           <article class="guide-card">
@@ -306,7 +485,7 @@
               See how Paybrim protects your account data and keeps every
               transaction transparent.
             </p>
-            <a href="#" class="link-text">Learn More</a>
+            <a href="#" class="link-text link-arrow">Learn More</a>
           </article>
         </div>
 
@@ -335,7 +514,7 @@
         </div>
       </section>
 
-      <!-- CLOSING BANNER -->
+      <!-- ================= CLOSING BANNER ================= -->
       <section class="banner">
         <svg
           class="banner-wave"
@@ -347,6 +526,11 @@
             d="M0 200C80 190 120 120 200 130S320 190 400 110 520 40 600 20"
             stroke="#FF6B4A"
             stroke-width="3" />
+          <path
+            d="M0 220C90 215 140 160 220 168S340 214 420 150 530 80 600 62"
+            stroke="#5EE0B5"
+            stroke-width="2"
+            opacity="0.5" />
         </svg>
         <h2>Ready to simplify how you handle money?</h2>
         <p>
@@ -357,7 +541,7 @@
       </section>
     </main>
 
-    <!-- FOOTER -->
+    <!-- ================= FOOTER ================= -->
     <footer class="footer">
       <div class="footer-grid">
         <div class="footer-brand">
