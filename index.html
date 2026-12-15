@@ -9,178 +9,440 @@
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet" />
-    <link rel="icon" href="images/gemini-svg.svg" type="image/svg+xml" />
+    <link rel="icon" href="images/logo.svg" />
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
+    <!-- HEADER -->
     <header class="topbar">
       <a href="#home" class="brand">
-        <img src="images/gemini-svg.svg" alt="" class="brand-logo" />
-        <span class="brand-name">Paybrim.</span>
+        <img src="images/logo.svg" alt="" class="brand-logo" />
+        <span class="brand-name">Paybrim</span>
       </a>
+
       <nav class="topnav">
-        <a href="#features" class="nav-links">Features</a>
-        <a href="#solutions" class="nav-links">Solutions</a>
-        <a href="#resources" class="nav-links">Resources</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#solutions" class="nav-link">Solutions</a>
+        <a href="#resources" class="nav-link">Resources</a>
       </nav>
-      <div class="btn">
-        <a href="#" class="sign-in">
-          <span>Get Started</span>
-        </a>
-      </div>
+
+      <a href="#" class="btn btn-primary">Get Started</a>
     </header>
-    <section class="hero" id="home">
-      <div>
-        <p class="badge">All-in-One Digital Finance</p>
-        <h1>
-          Manage payments, transfer funds, and track invoices in one place.
-        </h1>
-        <p class="intro">
-          Paybrim gives individuals and businesses a fast, intuitive, and
-          reliable way to send money, collect payments, and stay on top of every
-          invoice across any device.
-        </p>
 
-        <a href="#" class="btn btn-primary"> Get Started Free </a>
-        <a href="#features" class="btn btn-secondary"> Explore Features </a>
-      </div>
-      <!--text preview and invoice goes here-->
-    </section>
-    <section class="strip">
-      <p class="strip-label">Trusted by modern teams and growing businesses</p>
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-text">
+          <p class="eyebrow">All-in-One Digital Finance</p>
+          <h1>
+            Manage payments, transfer funds, and track invoices
+            <span class="highlight">in one place.</span>
+          </h1>
+          <p class="intro">
+            Paybrim gives individuals and businesses a fast, intuitive, and
+            reliable way to send money, collect payments, and stay on top of
+            every invoice across any device.
+          </p>
+          <div class="buttons">
+            <a href="#" class="btn btn-primary">Get Started Free</a>
+            <a href="#features" class="btn btn-secondary">Explore Features</a>
+          </div>
+        </div>
 
-      <ul class="logos">
-        <li class="wm wm-northstar">North<b>star</b></li>
-        <li class="wm wm-kova">KOVA<i>LABS</i></li>
-        <li class="wm wm-brightline">brightline</li>
-        <li class="wm wm-vero"><b>VERO</b>Logistics</li>
-        <li class="wm wm-stackfield"><b>stack</b>field</li>
-      </ul>
-    </section>
-    <section id="features">
-      <h2>Everything you need to move and manage money</h2>
-      <p>
-        Built for speed, clarity, and reliability—whether you are paying a
-        vendor or billing a client.
-      </p>
-      <div class="cards">
-        <!--card one-->
-        <article class="card">
-          <h3>Instant Fund Transfers</h3>
-          <p>
-            Send money locally or across accounts in seconds with clear tracking
-            and zero hidden delays.
-          </p>
-        </article>
-        <article>
-          <h3>Effortless Invoice Tracking</h3>
-          <p>
-            Create, send, and monitor invoices from one dashboard so you always
-            know what is paid, pending, or due.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Seamless Digital Payments</h3>
-          <p>
-            Accept and manage incoming payments smoothly with organized
-            transaction records ready whenever you need them.
-          </p>
-        </article>
-      </div>
-    </section>
-    <section id="solutions">
-      <h2>Built for the way you work</h2>
-      <p>
-        Flexible digital financial tools designed to adapt to individuals,
-        independent professionals, and growing teams.
-      </p>
-      <!--cards section-->
-      <div class="solution-card">
-        <img
-          src="images/freelancer-laptop.jpg"
-          alt="a young man working on his laptop" />
-        <p class="solution-text">
-          <span class="bold">For Freelancers & Creators</span> Send branded
-          invoices in seconds, track client payments, and keep project income
-          organized without spreadsheets.
+        <!-- Dashboard preview -->
+        <div class="dashboard">
+          <div class="dashboard-bar">
+            <span class="dot" aria-hidden="true"></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span class="dashboard-url">app.paybrim.com</span>
+            <img src="images/avatar.jpg" alt="" class="avatar" />
+          </div>
+
+          <div class="dashboard-body">
+            <div class="balance-card">
+              <div>
+                <p class="balance-label">Available Balance</p>
+                <p class="balance-amount">$14,850.00</p>
+              </div>
+              <span class="status-active">Active</span>
+            </div>
+
+            <div class="quick-actions">
+              <a href="#" class="btn btn-primary">Send Money</a>
+              <a href="#" class="btn btn-secondary">Request Payment</a>
+            </div>
+
+            <div class="invoices-header">
+              <h2 class="invoices-title">Recent Invoices</h2>
+              <a href="#" class="link-text">View all</a>
+            </div>
+
+            <ul class="invoice-list">
+              <li class="invoice">
+                <span class="invoice-name">INV-104 • Studio Design</span>
+                <span class="invoice-amount">$1,200.00</span>
+                <span class="badge badge-paid">Paid</span>
+              </li>
+              <li class="invoice">
+                <span class="invoice-name">INV-105 • Web Consulting</span>
+                <span class="invoice-amount">$850.00</span>
+                <span class="badge badge-pending">Pending</span>
+              </li>
+              <li class="invoice">
+                <span class="invoice-name">INV-106 • Monthly Retainer</span>
+                <span class="invoice-amount">$2,400.00</span>
+                <span class="badge badge-paid">Paid</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PARTNER STRIP -->
+      <section class="strip">
+        <p class="strip-label">
+          Trusted by modern teams and growing businesses
         </p>
-      </div>
-      <div class="solution-card">
-        <img
-          src="images/small-business.jpg"
-          alt="a young woman with a tablet" />
-        <p class="solution-text">
-          <span class="bold">For Small Businesses</span> Pay suppliers on time,
-          manage recurring bills, and monitor daily cash flow from any desktop
-          or mobile browser.
-        </p>
-      </div>
-      <div class="solution-card">
-        <img
-          src="images/man-using-phone-smiling.jpg"
-          alt="a man using his phone and smiling" />
-        <p class="solution-text">
-          <span class="bold">For Everyday Personal Finance</span> Transfer funds
-          to friends or family, split expenses, and keep a clear record of all
-          your digital transactions.
-        </p>
-      </div>
-    </section>
-    <!--How it works section-->
-    <section id="how-it-works">
-      <h2>Up and running in three simple steps</h2>
-      <ol class="steps">
-        <li>
-          <span>Create Your Account</span> Set up your Paybrim workspace in
-          minutes with a streamlined onboarding flow.
-        </li>
-        <li>
-          <span>Connect Your Payment Details</span> Link your preferred payout
-          account and customize your invoice preferences.
-        </li>
-        <li>
-          <span>Send, Track, and Get Paid</span> Transfer funds, issue invoices,
-          and monitor every transaction in real time.
-        </li>
-      </ol>
-    </section>
-    <!--Resources & FAQ Section-->
-    <section id="resources">
-      <h2 class="resources">Resources & frequently asked questions</h2>
-      <p class="resources-text">
-        Helpful guides and quick answers to help you get the most out of
-        Paybrim.
-      </p>
-      <div class="top-row">
+        <ul class="logos">
+          <li class="wm wm-northstar">North<b>star</b></li>
+          <li class="wm wm-kova">KOVA<i>LABS</i></li>
+          <li class="wm wm-brightline">brightline</li>
+          <li class="wm wm-vero"><b>VERO</b>Logistics</li>
+          <li class="wm wm-stackfield"><b>stack</b>field</li>
+        </ul>
+      </section>
+
+      <!-- FEATURES -->
+      <section id="features" class="section">
+        <div class="section-heading">
+          <h2>Everything you need to move and manage money</h2>
+          <p>
+            Built for speed, clarity, and reliability—whether you are paying a
+            vendor or billing a client.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="icon-box">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4" />
+              </svg>
+            </div>
+            <h3>Instant Fund Transfers</h3>
+            <p>
+              Send money locally or across accounts in seconds with clear
+              tracking and zero hidden delays.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5" />
+              </svg>
+            </div>
+            <h3>Effortless Invoice Tracking</h3>
+            <p>
+              Create, send, and monitor invoices from one dashboard so you
+              always know what is paid, pending, or due.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+                <rect x="3" y="6" width="18" height="13" rx="2" />
+                <path d="M3 10h18M7 15h4" />
+              </svg>
+            </div>
+            <h3>Seamless Digital Payments</h3>
+            <p>
+              Accept and manage incoming payments smoothly with organized
+              transaction records ready whenever you need them.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SOLUTIONS -->
+      <section id="solutions" class="section">
+        <div class="section-heading">
+          <h2>Built for the way you work</h2>
+          <p>
+            Flexible digital financial tools designed to adapt to individuals,
+            independent professionals, and growing teams.
+          </p>
+        </div>
+
+        <div class="solution-cards">
+          <article class="solution-card">
+            <img
+              src="images/freelancer-laptop.jpg"
+              alt="A young man working on his laptop"
+              width="1200"
+              height="675"
+              loading="lazy" />
+            <h3>For Freelancers &amp; Creators</h3>
+            <p>
+              Send branded invoices in seconds, track client payments, and keep
+              project income organized without spreadsheets.
+            </p>
+          </article>
+
+          <article class="solution-card">
+            <img
+              src="images/small-business.jpg"
+              alt="A shop owner checking a tablet"
+              width="1200"
+              height="675"
+              loading="lazy" />
+            <h3>For Small Businesses</h3>
+            <p>
+              Pay suppliers on time, manage recurring bills, and monitor daily
+              cash flow from any desktop or mobile browser.
+            </p>
+          </article>
+
+          <article class="solution-card">
+            <img
+              src="images/man-using-phone-smiling.jpg"
+              alt="A man smiling at his phone"
+              width="1200"
+              height="675"
+              loading="lazy" />
+            <h3>For Everyday Personal Finance</h3>
+            <p>
+              Transfer funds to friends or family, split expenses, and keep a
+              clear record of all your digital transactions.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how-it-works" class="section">
+        <div class="section-heading">
+          <h2>Up and running in three simple steps</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <h3>Create Your Account</h3>
+            <p>
+              Set up your Paybrim workspace in minutes with a streamlined
+              onboarding flow.
+            </p>
+          </li>
+          <li class="step">
+            <h3>Connect Your Payment Details</h3>
+            <p>
+              Link your preferred payout account and customize your invoice
+              preferences.
+            </p>
+          </li>
+          <li class="step">
+            <h3>Send, Track, and Get Paid</h3>
+            <p>
+              Transfer funds, issue invoices, and monitor every transaction in
+              real time.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- RESOURCES & FAQ -->
+      <section id="resources" class="section">
+        <div class="section-heading">
+          <h2>Resources &amp; frequently asked questions</h2>
+          <p>
+            Helpful guides and quick answers to help you get the most out of
+            Paybrim.
+          </p>
+        </div>
+
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>Getting Started Guide</h3>
+            <p>
+              Learn how to set up your profile, send your first transfer, and
+              customize invoice templates.
+            </p>
+            <a href="#" class="link-text">Read Guide</a>
+          </article>
+
+          <article class="guide-card">
+            <h3>Security &amp; Reliability Overview</h3>
+            <p>
+              See how Paybrim protects your account data and keeps every
+              transaction transparent.
+            </p>
+            <a href="#" class="link-text">Learn More</a>
+          </article>
+        </div>
+
+        <div class="faq">
+          <details open>
+            <summary>Can I use Paybrim on both my phone and laptop?</summary>
+            <p>
+              Yes—Paybrim is designed to deliver a fast, consistent experience
+              across desktop, tablet, and mobile browsers.
+            </p>
+          </details>
+          <details>
+            <summary>How fast are fund transfers processed?</summary>
+            <p>
+              Most transfers are initiated immediately with real-time status
+              updates right inside your dashboard.
+            </p>
+          </details>
+          <details>
+            <summary>Can I track unpaid and paid invoices separately?</summary>
+            <p>
+              Yes—every invoice is labeled automatically as Paid, Pending, or
+              Overdue so nothing slips through the cracks.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- CLOSING BANNER -->
+      <section class="banner">
+        <svg
+          class="banner-wave"
+          viewBox="0 0 600 240"
+          preserveAspectRatio="none"
+          fill="none"
+          aria-hidden="true">
+          <path
+            d="M0 200C80 190 120 120 200 130S320 190 400 110 520 40 600 20"
+            stroke="#FF6B4A"
+            stroke-width="3" />
+        </svg>
+        <h2>Ready to simplify how you handle money?</h2>
         <p>
-          <span>Getting Started Guide</span> Learn how to set up your profile,
-          send your first transfer, and customize invoice templates.
+          Join thousands of users managing payments, transfers, and invoices
+          with Paybrim.
         </p>
-        <a href="#" class="link-text">Read Guide</a>
+        <a href="#" class="btn btn-light">Create Your Free Account</a>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <img src="images/logo.svg" alt="" class="brand-logo" />
+            <span class="brand-name">Paybrim</span>
+          </a>
+          <p>
+            Fast, intuitive, and reliable digital financial services across
+            devices.
+          </p>
+        </div>
+
+        <nav class="footer-col" aria-label="Features">
+          <h3>Features</h3>
+          <ul>
+            <li><a href="#features">Fund Transfers</a></li>
+            <li><a href="#features">Invoice Tracking</a></li>
+            <li><a href="#features">Digital Payments</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Solutions">
+          <h3>Solutions</h3>
+          <ul>
+            <li><a href="#solutions">Freelancers</a></li>
+            <li><a href="#solutions">Small Businesses</a></li>
+            <li><a href="#solutions">Personal Finance</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Resources">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#resources">Getting Started Guide</a></li>
+            <li><a href="#resources">Security Overview</a></li>
+            <li><a href="#resources">FAQ</a></li>
+          </ul>
+        </nav>
       </div>
-      <div class="top-row">
-        <p>
-          <span>Security & Reliability Overview</span> See how Paybrim protects
-          your account data and keeps every transaction transparent.
-        </p>
-        <a href="#" class="link-text">Learn More</a>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Paybrim. All rights reserved.</p>
+        <div class="socials">
+          <a href="#" aria-label="X">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              aria-hidden="true">
+              <path d="M4 4l16 16M20 4L4 20" />
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true">
+              <rect x="3" y="9" width="4" height="12" />
+              <circle cx="5" cy="5" r="2.2" />
+              <path
+                d="M10 9h4v2c1-1.6 2.6-2.4 4.4-2.4 3 0 3.6 2 3.6 4.6V21h-4v-6.6c0-1.4-.4-2.4-1.8-2.4S14 13 14 14.4V21h-4z" />
+            </svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="4" />
+              <path d="M10 9l5 3-5 3z" fill="currentColor" />
+            </svg>
+          </a>
+        </div>
       </div>
-      <!--Pure-HTML FAQ Items-->
-      <details>
-        <summary>Can I use Paybrim on both my phone and laptop?</summary>
-        Yes—Paybrim is designed to deliver a fast, consistent experience across
-        desktop, tablet, and mobile browsers.
-      </details>
-      <details>
-        <summary>How fast are fund transfers processed</summary>
-        Most transfers are initiated immediately with real-time status updates
-        right inside your dashboard.
-      </details>
-      <details>
-        <summary>Can I track unpaid and paid invoices separately?</summary>
-        Yes—every invoice is labeled automatically as Paid, Pending, or Overdue
-        so nothing slips through the cracks.
-      </details>
-    </section>
+    </footer>
   </body>
 </html>
